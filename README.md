@@ -153,17 +153,20 @@ Postman and Open Collection request collections.
 - [Alpha Vantage API](https://apis.io/collections/alpha-vantage/postman-alpha-vantage-plugin-openapi/)
 - [Alpha Vantage Stock Time Series API](https://apis.io/collections/alpha-vantage/postman-alpha-vantage-stock-time-series-api/)
 
-#### Overlays (1)
+#### Overlays (3)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Alpha Vantage Certification Overlay](https://apis.io/overlays/alpha-vantage/alpha-vantage-certification-overlay/)
+- [Alpha Vantage Query Api Phrasing Overlay](https://apis.io/overlays/alpha-vantage/alpha-vantage-query-api-phrasing-overlay/)
 - [Alpha Vantage Stock Time Series Api Overlay](https://apis.io/overlays/alpha-vantage/alpha-vantage-stock-time-series-api-overlay/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Alpha Vantage — jsonschema rules](https://apis.io/rules/alpha-vantage/alpha-vantage-jsonschema-spectral-rules/)
+- [Alpha Vantage API Rules](https://apis.io/rules/alpha-vantage/alpha-vantage-rules/)
 - [Alpha Vantage API Rules](https://apis.io/rules/alpha-vantage/alpha-vantage-spectral-rules/)
 
 #### Security (2)
@@ -179,11 +182,12 @@ The permissions the API asks for.
 
 - [Alpha Vantage Scopes](https://apis.io/scopes/alpha-vantage/alpha-vantage-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Alpha Vantage Plans Pricing](https://apis.io/plans/alpha-vantage/alpha-vantage-plans-pricing/)
+- [Alpha Vantage Price Estimates](https://apis.io/plans/alpha-vantage/alpha-vantage-price-estimates/)
 
 #### Rate limits (1)
 
